@@ -2,7 +2,7 @@
 Feature: Login And Checkout
   Scenario: Login valid and checkout product
     Given The user opens the Klik Indomaret app
-    And Gives valid credentials
+    And The user gives valid credentials
 
 
 #

@@ -101,7 +101,7 @@
                             <goal>generate</goal>
                         </goals>
                         <configuration>
-                            <projectName>Cocoa Trace FG Cargil - Release 555 - Version 3.436 (1049079)</projectName>
+                            <projectName>Klik Indomaret Automation Test</projectName>
                             <outputDirectory>${project.build.directory}/cucumber-report-html</outputDirectory>
                             <cucumberOutput>${project.build.directory}/cucumber.json</cucumberOutput>
                         </configuration>

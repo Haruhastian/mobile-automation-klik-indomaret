@@ -1,4 +1,5 @@
 com\koltiva\stepdef\test\Test.class
 com\koltiva\hooks\Hooks.class
+com\koltiva\stepdef\test\LoginAndCheckoutTest.class
 com\koltiva\runners\RunCukesTest.class
 TestlinkTest.class

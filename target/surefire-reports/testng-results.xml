@@ -2,12 +2,12 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2024-05-15T15:58:44 ICT" name="Surefire suite" finished-at="2024-05-15T15:58:45 ICT" duration-ms="1361">
+  <suite started-at="2026-08-09T03:04:14 ICT" name="Surefire suite" finished-at="2026-08-09T03:04:14 ICT" duration-ms="896">
     <groups>
     </groups>
-    <test started-at="2024-05-15T15:58:44 ICT" name="Surefire test" finished-at="2024-05-15T15:58:45 ICT" duration-ms="1361">
+    <test started-at="2026-08-09T03:04:14 ICT" name="Surefire test" finished-at="2026-08-09T03:04:14 ICT" duration-ms="896">
       <class name="TestlinkTest">
-        <test-method signature="test()" started-at="2024-05-15T15:58:44 ICT" name="test" finished-at="2024-05-15T15:58:45 ICT" duration-ms="1307" status="PASS">
+        <test-method signature="test()" started-at="2026-08-09T03:04:14 ICT" name="test" finished-at="2026-08-09T03:04:14 ICT" duration-ms="858" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- test -->

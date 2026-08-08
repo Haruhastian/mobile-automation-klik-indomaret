@@ -46,7 +46,7 @@ public class Hooks {
         caps.setCapability("platformVersion", props.getProperty("data.platformVersion"));
         caps.setCapability("udid",props.getProperty("data.udid"));
         caps.setCapability("app", new File(System.getProperty("user.dir")
-                + "/src/test/resources/apk/apk-demo/MyDemoApp.apk").getAbsolutePath());
+                + "/src/test/resources/apk/apk-demo/com.indomaret.klikindomaret.apk").getAbsolutePath());
         caps.setCapability("appPackage", props.getProperty("data.appPackage"));
         caps.setCapability("appActivity", props.getProperty("data.appActivity"));
         caps.setCapability("automationName","UiAutomator2");
@@ -65,7 +65,7 @@ public class Hooks {
 
     @After(order = 0)
     public void stopAndroidDriver() throws InterruptedException{
-        Thread.sleep(3000);
+        Thread.sleep(500);
         driver.closeApp();
         driver.quit();
     }

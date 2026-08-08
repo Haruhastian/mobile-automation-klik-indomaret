@@ -84,17 +84,17 @@ public class Products extends BasePage {
     private MobileElement isLogout;
 
 
-
-
     public Products(AndroidDriver<AndroidElement> driver) {
         super(driver);
     }
+
     public void clickOnSideMenu() {
         click(openMenuButton);
     }
     public void clickOnLoginSide(){
         click(loginSideButton);
     }
+
     public void fillOnUsername(String username){
         sendKeys(usernameField, username);
     }
